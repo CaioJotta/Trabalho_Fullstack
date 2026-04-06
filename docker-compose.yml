@@ -3,9 +3,11 @@ services:
     image: mongo:7
     container_name: mongo_fullstack
     ports:
-    - "27019:27017"
+      - "27019:27017"
     volumes:
       - mongo_data:/data/db
+    networks:
+      - rede_fullstack
 
   mysql:
     image: mysql:8
@@ -18,6 +20,12 @@ services:
       - "3307:3306"
     volumes:
       - mysql_data:/var/lib/mysql
+    networks:
+      - rede_fullstack
+
+networks:
+  rede_fullstack:
+    driver: bridge
 
 volumes:
   mongo_data:
