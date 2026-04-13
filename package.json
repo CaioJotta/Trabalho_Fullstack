@@ -1,23 +1,25 @@
 {
-  "name": "aula_02",
+  "name": "api-poliglota",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "API em Node.js com Arquitetura em Camadas, usando MySQL e MongoDB",
+  "main": "src/app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js",
-    "dev": "nodemon server.js"
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "nodejs",
+    "express",
+    "mysql",
+    "mongodb",
+    "docker"
+  ],
+  "author": "Jotta",
   "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1",
-    "mongoose": "^9.2.4",
-    "mysql2": "^3.20.0"
-  },
-  "devDependencies": {
-    "nodemon": "^3.1.14"
+    "dotenv": "^16.0.0",
+    "express": "^4.19.0",
+    "mongoose": "^8.3.0",
+    "mysql2": "^3.9.0"
   }
 }
